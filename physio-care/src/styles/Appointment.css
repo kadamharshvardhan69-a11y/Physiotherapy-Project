@@ -1,0 +1,351 @@
+
+.appointment-page {
+  background: #f4f9f8;
+  min-height: 100vh;
+  color: #183d3b;
+}
+
+/* Hero */
+.appointment-hero {
+  text-align: center;
+  padding: 75px 6%;
+  color: white;
+  background:
+    linear-gradient(rgba(10,55,51,.91), rgba(10,55,51,.85)),
+    url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+}
+
+.appointment-hero span,
+.booking-success > span {
+  color: #80ded0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.appointment-hero h1 {
+  font-size: clamp(35px, 5vw, 52px);
+  margin: 15px 0;
+}
+
+.appointment-hero p {
+  color: #d8eae7;
+  line-height: 1.7;
+}
+
+/* Main */
+.appointment-container {
+  max-width: 1200px;
+  margin: -25px auto 0;
+  padding: 0 25px 90px;
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 35px;
+  align-items: start;
+}
+
+.appointment-info {
+  padding: 35px 15px;
+}
+
+.appointment-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #159b91;
+  margin-bottom: 35px;
+}
+
+.appointment-brand h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.appointment-info > h2 {
+  font-size: 34px;
+  line-height: 1.3;
+  margin-bottom: 15px;
+}
+
+.appointment-info > p {
+  color: #718080;
+  line-height: 1.8;
+}
+
+.appointment-benefit {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-top: 27px;
+}
+
+.appointment-benefit > svg {
+  color: #159b91;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.appointment-benefit h4 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.appointment-benefit p {
+  color: #718080;
+  font-size: 14px;
+  margin: 0;
+}
+
+.appointment-note {
+  background: #e3f4f0;
+  padding: 20px;
+  margin-top: 35px;
+  border-radius: 12px;
+  border-left: 4px solid #159b91;
+}
+
+.appointment-note p {
+  margin-bottom: 0;
+  color: #52716c;
+  font-size: 14px;
+}
+
+/* Form */
+.appointment-form-card {
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  border: 1px solid #e4efed;
+  box-shadow: 0 12px 40px rgba(15,70,65,.08);
+  margin-top: 0;
+}
+
+.appointment-form-heading {
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e8efed;
+  margin-bottom: 25px;
+}
+
+.appointment-form-heading h2 {
+  font-size: 24px;
+  margin: 0 0 8px;
+}
+
+.appointment-form-heading p {
+  color: #718080;
+  font-size: 14px;
+  margin: 0;
+}
+
+.appointment-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px;
+}
+
+.appointment-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 19px;
+}
+
+.appointment-field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #365c58;
+}
+
+.appointment-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.appointment-input > svg {
+  position: absolute;
+  left: 13px;
+  color: #159b91;
+  pointer-events: none;
+}
+
+.appointment-field input,
+.appointment-field select,
+.appointment-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #dce8e5;
+  background: #fbfdfc;
+  border-radius: 8px;
+  padding: 13px;
+  color: #183d3b;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+}
+
+.appointment-input input,
+.appointment-input select {
+  padding-left: 42px;
+}
+
+.appointment-field input:focus,
+.appointment-field select:focus,
+.appointment-field textarea:focus {
+  border-color: #159b91;
+  box-shadow: 0 0 0 3px rgba(21,155,145,.10);
+}
+
+.appointment-field textarea {
+  resize: vertical;
+}
+
+.appointment-submit {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #159b91;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.appointment-submit:hover {
+  background: #107d75;
+  transform: translateY(-2px);
+}
+
+.appointment-disclaimer {
+  color: #82908e;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 15px 0 0;
+}
+
+/* Success */
+.booking-success {
+  max-width: 600px;
+  margin: 75px auto;
+  padding: 40px;
+  background: white;
+  text-align: center;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(15,70,65,.08);
+}
+
+.success-icon {
+  color: #159b91;
+  margin-bottom: 20px;
+}
+
+.booking-success > span {
+  color: #159b91;
+}
+
+.booking-success h1 {
+  font-size: 32px;
+}
+
+.booking-success > p {
+  color: #718080;
+  line-height: 1.7;
+}
+
+.booking-summary {
+  margin: 25px 0;
+  padding: 20px;
+  background: #f3f9f8;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.booking-summary h3 {
+  margin-top: 0;
+}
+
+.booking-summary p {
+  color: #55716d;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.back-home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #159b91;
+  text-decoration: none;
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+  .appointment-container {
+    grid-template-columns: 1fr;
+  }
+
+  .appointment-info {
+    padding: 35px 10px 10px;
+  }
+}
+
+@media (max-width: 550px) {
+  .appointment-hero {
+    padding: 60px 5%;
+  }
+
+  .appointment-container {
+    padding: 0 15px 55px;
+  }
+
+  .appointment-form-card {
+    padding: 23px 17px;
+  }
+
+  .appointment-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .appointment-info > h2 {
+    font-size: 28px;
+  }
+
+  .booking-success {
+    margin: 35px 15px;
+    padding: 25px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .appointment-hero h1 {
+    font-size: 32px;
+  }
+
+  .appointment-info {
+    padding-left: 4px;
+    padding-right: 4px;
+  }
+
+  .appointment-field input,
+  .appointment-field select,
+  .appointment-field textarea {
+    font-size: 16px;
+  }
+
+  .appointment-form-heading h2,
+  .booking-success h1 {
+    overflow-wrap: anywhere;
+  }
+}

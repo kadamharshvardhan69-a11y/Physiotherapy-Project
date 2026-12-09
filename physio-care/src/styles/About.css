@@ -1,0 +1,389 @@
+
+.about-page {
+  color: #183d3b;
+  background: #fff;
+}
+
+/* Hero */
+.about-hero {
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  padding: 75px 8%;
+  background:
+    linear-gradient(90deg, rgba(8, 47, 45, .92), rgba(8, 47, 45, .55)),
+    url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1800&q=85")
+    center/cover no-repeat;
+}
+
+.about-hero-content {
+  max-width: 680px;
+  color: white;
+}
+
+.about-hero-content > span,
+.about-cta span {
+  color: #8de0d2;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-hero h1 {
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.15;
+  margin: 18px 0;
+}
+
+.about-hero h1 strong {
+  color: #80ded0;
+}
+
+.about-hero p {
+  max-width: 580px;
+  color: #e0efed;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.about-hero-btn,
+.about-cta a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #159b91;
+  color: white;
+  text-decoration: none;
+  padding: 14px 23px;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 18px;
+  transition: .3s;
+}
+
+.about-hero-btn:hover,
+.about-cta a:hover {
+  background: #107d75;
+  transform: translateY(-3px);
+}
+
+/* Story */
+.about-story {
+  max-width: 1250px;
+  margin: auto;
+  padding: 100px 7%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.about-story-image {
+  position: relative;
+}
+
+.about-story-image img {
+  display: block;
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.story-image-label {
+  position: absolute;
+  bottom: 22px;
+  left: 22px;
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  padding: 17px;
+  background: white;
+  color: #159b91;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,.12);
+}
+
+.story-image-label h4 {
+  margin: 0 0 4px;
+  color: #183d3b;
+}
+
+.story-image-label p {
+  margin: 0;
+  color: #718080;
+  font-size: 13px;
+}
+
+.about-section-label {
+  color: #159b91;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-story-content h2 {
+  font-size: 38px;
+  line-height: 1.25;
+  margin: 17px 0;
+}
+
+.about-story-content h2 span {
+  color: #159b91;
+}
+
+.about-story-content > p {
+  color: #718080;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.about-check-list {
+  display: grid;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.about-check-list div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #365c58;
+  font-weight: 500;
+}
+
+.about-check-list svg {
+  color: #159b91;
+  flex-shrink: 0;
+}
+
+.about-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #159b91;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* Mission and Vision */
+.about-purpose {
+  padding: 75px 7%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  background: #f3f9f8;
+}
+
+.purpose-card {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid #e4efed;
+  transition: .3s;
+}
+
+.purpose-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(15, 100, 90, .09);
+}
+
+.purpose-icon,
+.about-value-icon {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #e5f5f2;
+  color: #159b91;
+  margin-bottom: 20px;
+}
+
+.purpose-card > span {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #159b91;
+  font-weight: 700;
+}
+
+.purpose-card h2 {
+  font-size: 25px;
+  margin: 12px 0;
+}
+
+.purpose-card p {
+  color: #718080;
+  line-height: 1.8;
+}
+
+/* Values */
+.about-values {
+  max-width: 1250px;
+  margin: auto;
+  padding: 95px 7%;
+}
+
+.about-values-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.about-values-heading h2 {
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.about-values-heading p {
+  color: #718080;
+}
+
+.about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.about-value-card {
+  padding: 28px 22px;
+  border: 1px solid #e5efed;
+  border-radius: 15px;
+  transition: .3s;
+}
+
+.about-value-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px rgba(15,100,90,.09);
+  border-color: #159b91;
+}
+
+.about-value-card h3 {
+  font-size: 18px;
+  margin: 0 0 10px;
+}
+
+.about-value-card p {
+  color: #718080;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* CTA */
+.about-cta {
+  margin: 0 7% 80px;
+  padding: 45px;
+  border-radius: 18px;
+  background: #123f3c;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.about-cta h2 {
+  font-size: 30px;
+  max-width: 650px;
+  margin: 12px 0;
+}
+
+.about-cta p {
+  color: #d1e4e1;
+  margin: 0;
+}
+
+.about-cta a {
+  flex-shrink: 0;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-story {
+    gap: 35px;
+  }
+
+  .about-values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-cta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 650px) {
+  .about-hero {
+    min-height: 430px;
+    padding: 60px 6%;
+    background-position: 58% center;
+  }
+
+  .about-story {
+    grid-template-columns: 1fr;
+    padding: 65px 6%;
+  }
+
+  .about-story-image img {
+    height: 330px;
+  }
+
+  .about-story-content h2,
+  .about-values-heading h2 {
+    font-size: 30px;
+  }
+
+  .about-purpose {
+    grid-template-columns: 1fr;
+    padding: 60px 6%;
+  }
+
+  .purpose-card {
+    padding: 28px;
+  }
+
+  .about-values {
+    padding: 65px 6%;
+  }
+
+  .about-values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-cta {
+    margin: 0 5% 55px;
+    padding: 30px 24px;
+  }
+
+  .about-cta h2 {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero h1 {
+    font-size: 34px;
+  }
+
+  .story-image-label {
+    right: 12px;
+    left: 12px;
+    bottom: 12px;
+  }
+
+  .about-story-image img {
+    height: 280px;
+  }
+
+  .about-check-list div {
+    align-items: flex-start;
+  }
+
+  .about-cta {
+    margin-left: 4%;
+    margin-right: 4%;
+  }
+}
