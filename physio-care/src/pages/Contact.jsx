@@ -281,11 +281,18 @@ function Contact() {
           </p>
         </div>
 
-        <div className="contact-map-placeholder">
-          <MapPin size={38} />
-          <h3>Our Clinic Location</h3>
-          <p>Replace this area with your actual Google Maps embed.</p>
-        </div>
+        <div className="contact-map-container">
+  <iframe
+    title="Physiotherapy Clinic Location"
+    src="https://www.google.com/maps?q=Pune,Maharashtra&output=embed"
+    width="100%"
+    height="400"
+    style={{ border: 0 }}
+    allowFullScreen
+    loading="lazy"
+    referrerPolicy="no-referrer-when-downgrade"
+  ></iframe>
+</div>
       </section>
 
     </main>
